@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "286 (Rossignol Sawblade added)";
+window.TS_BUILD = "287 (Sublime 83/88, Jones Howler; UltraViolet no-discount)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -514,6 +514,28 @@ const PRODUCTS = [
   },
   // ── KÄSTLE ADULTS ─────────────────────────────────────
   {
+    name:"K\u00e4stle Sublime 83", hlName:"Sublime 83", brand:"K\u00e4stle", price:849.99, noDiscount:true, badge:"New", badgeType:"new", icon:"\U0001F3BF",
+    cat:"skis", sub:"kastle", gender:"unisex", age:"adult", cond:"new", bindings:true, flatmount:false, popular:189,
+    desc:"Frontside all-mountain carver with a double-Titanal layup. 83mm underfoot for precise, confident edge grip on firm snow.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"170cm",qty:0,hlId:102398},{label:"177cm",qty:0,hlId:102399}],
+    images:["https://cdn.shopify.com/s/files/1/0670/5135/6456/files/2027-kastle-sublime-83-skis-asub8326-1-asub8326.jpg?v=1778769541"],
+    longDesc:"The Sublime 83 is K\u00e4stle's friendlier take on the frontside carver \u2014 the same Austrian precision as the race-bred MX line, with enough forgiveness that you don't have to be perfect to enjoy it. Two sheets of Titanal over a Twin Core of alternating poplar and beech give it the damp, planted feel K\u00e4stle is known for, while the Twin Core keeps it noticeably livelier underfoot than the MX's Infini Core. At 126/83/112 with a 16.3m radius at 177cm, it holds an edge like a carver but still comes around quickly in tighter terrain. The All-Mountain Rocker in the tip helps it engage smoothly instead of grabbing, and the Hook Free Tail lets you release a turn without being bucked. Hollowtech 2.0 in the shovel cuts chatter at speed. A ski for advancing intermediates who want something they can grow into, and for advanced skiers who want the MX feel without the MX demands. Handcrafted in Austria.",
+    specs:{"Brand":"K\u00e4stle","Model":"Sublime 83","Waist Width":"83mm","Dimensions":"126 / 83 / 112mm @ 177cm","Turn Radius":"16.3m @ 177cm","Profile":"Rocker / Camber","Core":"Twin Core \u2014 Poplar / Beech","Construction":"Double Titanal + Fiberglass, Powerzone Sidewall","Technology":"Hollowtech 2.0, Fast Grip Shovel, Hook Free Tail","Base":"Sintered","Weight":"1730g per ski","Terrain":"All-Mountain / Groomers / Moguls","Skill Level":"Advanced\u2013Expert","Country":"Austria"},
+    breakdown:[{label:"Skis (K\u00e4stle Sublime 83)",amount:849.99},{label:"Total",amount:849.99}]
+  },
+  {
+    name:"K\u00e4stle Sublime 88", hlName:"Sublime 88", brand:"K\u00e4stle", price:899.99, noDiscount:true, badge:"New", badgeType:"new", icon:"\U0001F3BF",
+    cat:"skis", sub:"kastle", gender:"unisex", age:"adult", cond:"new", bindings:true, flatmount:false, popular:188,
+    desc:"One-quiver all-mountain ski. Double Titanal over a poplar-beech core for grip on hardpack and float when it softens.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"173cm",qty:0,hlId:102396},{label:"180cm",qty:0,hlId:102397}],
+    images:["https://cdn.shopify.com/s/files/1/0670/5135/6456/files/2027-kastle-sublime-88-skis-asub8826-1-asub8826.jpg?v=1778769540"],
+    longDesc:"The Sublime 88 is the do-everything ski in K\u00e4stle's Sublime line \u2014 five millimeters wider than the 83 and noticeably more versatile for it. At 130/88/114 with an 18.4m radius at 180cm, it has the edge grip to carve a firm morning groomer and enough width underfoot to stay afloat when the snow softens up. Two sheets of Titanal over the poplar-beech Twin Core keep it damp and composed at speed without feeling dead, and the progressive rocker \u2014 All-Mountain Rocker in the tip, slightly more in the tail \u2014 makes it easy to steer through bumps and trees. Hollowtech 2.0 in the shovel damps chatter, and the Hook Free Tail keeps it forgiving on exit. This is a generalist rather than a specialist: if you want one pair of skis for everything the mountain gives you, this is the one. Handcrafted in Austria.",
+    specs:{"Brand":"K\u00e4stle","Model":"Sublime 88","Waist Width":"88mm","Dimensions":"130 / 88 / 114mm @ 180cm","Turn Radius":"18.4m @ 180cm","Profile":"Rocker / Camber","Core":"Twin Core \u2014 Poplar / Beech","Construction":"Double Titanal + Fiberglass, Powerzone Sidewall","Technology":"Hollowtech 2.0, Fast Grip Shovel, Hook Free Tail","Base":"Sintered","Weight":"1987g per ski","Terrain":"All-Mountain / Groomers / Moguls","Skill Level":"Advanced\u2013Expert","Country":"Austria"},
+    breakdown:[{label:"Skis (K\u00e4stle Sublime 88)",amount:899.99},{label:"Total",amount:899.99}]
+  },
+  {
     name:"Kästle EX74", hlName:"Kastle EX74", brand:"Kästle", price:529.99, badge:"New", badgeType:"new", icon:"🎿",
     cat:"skis", sub:"kastle", gender:"unisex", age:"adult", cond:"new", bindings:true, flatmount:false, popular:191,
     desc:"Expert-level frontside carver from Kästle. 74mm waist delivers surgical precision on groomed runs.",
@@ -521,7 +543,6 @@ const PRODUCTS = [
     sizes:[{label:"140cm",qty:0,hlId:100878},{label:"148cm",qty:0,hlId:100879},{label:"156cm",qty:0,hlId:100880},{label:"164cm",qty:0,hlId:100881},{label:"172cm",qty:0,hlId:100882}],
     images:["https://cdn.shoplightspeed.com/shops/648464/files/50592375/1652x2313x2/kastle-kastle-ex-74-skis-w-k10-slr-gw-bindings.jpg"],
     longDesc:"The EX74 is Kästle\'s expert-level frontside carver, purpose-built for skiers who crave surgical precision on groomed runs. At 74mm underfoot, it\'s one of the narrowest skis in the Kästle lineup, engineered for explosive short turns and confident long-radius carving at high speed. The Semi-Cap Sandwich Sidewall and Hollowtech Race technology ensure maximum edge grip and power transmission, while the Symbio Core keeps the ski lively and maneuverable. For committed piste skiers who want that World Cup feeling every run. Engineered and handcrafted in Austria.",
-    longDesc:"The Shaman 99 is a modern evolution of one of Icelantic\'s most iconic shapes. Its tight turning radius, wide shovel, and powerful edge hold make it a carver\'s dream — built for skiers who want to lay deep trenches and drive through every turn. Icelantic updated the original Shaman with new materials, a tapered shape, and 8mm of camber underfoot for lively rebound. The rockered tip and tail keep the shovel from diving in deep snow, giving you a frontside-focused ride with genuine off-piste capability. Handmade in Denver, CO. Backed by Icelantic\'s 3-Year Bombproof Warranty.",
     specs:{"Waist Width":"74mm","Profile":"Camber","Core":"Poplar Beech + Titanal","Construction":"Sandwich Sidewall","Technology":"Hollowtech","Terrain":"On-Piste / Frontside","Skill Level":"Expert","Country":"Austria"},
     breakdown:[{label:"Skis (Kästle EX74)",amount:799},,{label:"Total",amount:799}]
   },
@@ -1972,6 +1993,17 @@ const BINDINGS = [
 
   // ── NEW SNOWBOARDS: JONES ────────────────────────────
   {
+    name:"Jones Howler", hlName:"Howler Snb", brand:"Jones", price:699.99, noDiscount:true, badge:"Freeride", badgeType:"new", icon:"\U0001F3C2",
+    cat:"snowboards", sub:"jones", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:176,
+    desc:"Freeride-freestyle crossover from Victor De Le Rue and Elena Hight. Full camber and a triple-density Power Core for spines, drops and big turns.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"157W",qty:0,hlId:102482},{label:"158cm",qty:0,hlId:102483},{label:"160W",qty:0,hlId:102484}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1165263.jpg?v=1767735852"],
+    longDesc:"The Howler is what happens when two of the best freeriders alive \u2014 Victor De Le Rue and Elena Hight \u2014 refuse to pick between freeride and freestyle. It sits between the Stratos and the Flagship in Jones's lineup: High Power Camber runs tip to tail with an extended flat zone under the rear inserts, so it loads up and releases with real snap instead of washing out. Tail Kicks give an abrupt tail transition for stomping landings and slashing out of them. The directional shape carries a longer nose, 8mm of taper and a 2cm setback, which keeps the tip up in deep snow without costing you the ability to ride switch out of a trick. Inside, the triple-density Power Core blends bamboo, paulownia and poplar with Koroyd dampening and ampliTex carbon/flax stringers \u2014 mid-stiff and responsive, but not punishing. A Medium 3D Contour Base with 4mm of spoon bevel in the nose keeps it loose and surfy, while Medium Traction Tech adds bite on firm days. Sintered 8000 base, recycled German steel edges, recycled ABS sidewalls. Rated 9/10 for both powder and freestyle \u2014 a board for riders who want the whole mountain, not one corner of it.",
+    specs:{"Brand":"Jones","Model":"Howler","Profile":"High Power Camber (full camber, flat zone under rear inserts)","Shape":"Directional \u2014 8mm taper, 2cm setback","Flex":"Mid-Stiff (8 / 10)","Core":"Power Core \u2014 Bamboo / Paulownia / Poplar w/ Koroyd","Laminate":"Triax Fiberglass + ampliTex Carbon/Flax","Base":"Sintered 8000","Base Shape":"Medium 3D Contour \u2014 4mm nose spoon","Edges":"Recycled German Steel, Medium Traction Tech","Sidecut":"8.0m\u20138.8m by size","Terrain":"Freeride / Powder / Freestyle","Skill Level":"Intermediate\u2013Expert","Gender":"Unisex"},
+    breakdown:[{label:"Snowboard",amount:699.99},{label:"Total",amount:699.99}]
+  },
+  {
     name:"Jones Tweaker Pro", brand:"Jones", price:503.99, customMsrp:629.99, customPrice:503.99, msrp:629.99, badge:"Freestyle", badgeType:"new", icon:"🏂",
     cat:"snowboards", sub:"jones", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:168,
     desc:"Jones' dedicated freestyle twin. Flat-to-rocker profile, a twin shape, and light poplar/paulownia core for maximum creativity in the park and beyond.",
@@ -2144,7 +2176,7 @@ const BINDINGS = [
     specs:{"Brand":"Rossignol","Profile":"Flat-to-Rocker","Core":"Poplar","Shape":"Twin","Terrain":"All-Mountain / Park","Skill Level":"Beginner–Intermediate","Age":"Junior","Country":"France"}
   },
   {
-    name:"Rossignol UltraViolet Snowboard", brand:"Rossignol", price:399.99, badge:"", badgeType:"default", icon:"🏂",
+    name:"Rossignol UltraViolet Snowboard", brand:"Rossignol", price:399.99, noDiscount:true, badge:"", badgeType:"default", icon:"🏂",
     cat:"snowboards", sub:"rossignol", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:122,
     desc:"All-mountain freestyle snowboard with a poplar core and forgiving directional twin shape. A great step-up board for intermediate riders exploring the whole mountain.",
     action:"Add to Cart", link:null,
