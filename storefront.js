@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "288 (Howler + Huck Knife correct colorway images)";
+window.TS_BUILD = "289 (Salomon Pulse official colorway images)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -507,7 +507,7 @@ const PRODUCTS = [
     desc:"Forgiving all-mountain board for riders finding their feet. Flat Out Camber and Bite Free Edges make linking turns easy and catching an edge hard.",
     action:"Add to Cart", link:null,
     sizes:[{label:"145cm",qty:0,hlId:102118},{label:"149cm",qty:0,hlId:101991},{label:"152cm",qty:0,hlId:101992},{label:"156cm",qty:0,hlId:101993},{label:"158W",qty:0,hlId:101994},{label:"160cm",qty:0,hlId:101989},{label:"162W",qty:0,hlId:101990}],
-    images:["https://www.evo.com/cdn/shop/files/product-image-1108406.jpg?v=1767733334","https://www.evo.com/cdn/shop/files/product-image-1108408.jpg?v=1767733332","https://www.evo.com/cdn/shop/files/product-image-1108407.jpg?v=1767733335","https://www.evo.com/cdn/shop/files/product-image-1108409.jpg?v=1767733334"],
+    images:["https://cdn.dam.salomon.com/d31a10d0-a688-4757-b7fe-b3b801009807/L49292900/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/d3fc49f3-2224-4eec-b817-b3b8010694c3/L49292900/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/70321d70-0349-4c43-95cb-b3b8010b119e/L49292900/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/a82cf68e-0cd7-4f5b-8fc8-b3b801086740/L49292900/PNG-2000px-max-72dpi.png"],
     longDesc:"The Pulse is the board that gets people hooked. Its soft flex and Flat Out Camber profile \u2014 flat between the feet with rocker at the tip and tail \u2014 make it genuinely hard to catch an edge, which is exactly what a new rider needs while the muscle memory is still forming. Bite Free Edges are detuned at the contact points so the board slides and pivots instead of grabbing, in soft snow and on firm groomer mornings alike. The Directional Twin shape rides comfortably switch while still favoring a forward stance, so it keeps up as skills progress rather than needing to be replaced after one season. Light, forgiving and genuinely fun from the first chairlift \u2014 one of the easiest boards in the Salomon line to learn on.",
     specs:{"Brand":"Salomon","Model":"Pulse","Profile":"Flat Out Camber (flat underfoot, rocker tip & tail)","Shape":"Directional Twin","Flex":"Soft","Edges":"Bite Free","Terrain":"All-Mountain","Skill Level":"Beginner\u2013Intermediate","Gender":"Unisex"},
     breakdown:[{label:"Snowboard",amount:399.99},{label:"Total",amount:399.99}]
