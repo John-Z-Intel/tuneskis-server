@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "282 (fix: stale deal price in saved cart now self-corrects; limit wording = 1/day total)";
+window.TS_BUILD = "286 (Rossignol Sawblade added)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -489,6 +489,28 @@ const PRODUCTS = [
     sizes:[{label:"147cm",qty:0,hlId:101463},{label:"152cm",qty:0,hlId:101464},{label:"154cm",qty:0,hlId:101465},{label:"157cm",qty:0,hlId:101466}],
     images:["https://images.evo.com/imgp/700/268872/1190391/salomon-dancehaul-snowboard-2026-.jpg","https://images.evo.com/imgp/700/268872/1190390/salomon-dancehaul-snowboard-2026-.jpg","https://images.evo.com/imgp/700/268872/1190394/salomon-dancehaul-snowboard-2026-.jpg"],
     longDesc:"Turn up for the Dancehaul. This unisex all-mountain board has a mountain of personality for every riding style. Extra width and a tapered directional shape transform ordinary to extraordinary with maximum agility in any snow scenario. Rock Out Camber — flat between your bindings for stability, camber near your feet for response, and a rocker on the tip and tail for pressability — combined with a Popster Core and Ghost Basalt Stringers serve as a reminder that freestyle can happen anywhere on the mountain. A medium flex balances playfulness and response, fitting a variety of terrain and ability levels. Whether you\'re charging groomers, hunting side hits, or floating through powder, the Dancehaul brings the good times."
+  },
+  {
+    name:"Salomon Huck Knife", brand:"Salomon", price:579.99, customMsrp:579.99, customPrice:579.99, badge:"Park", badgeType:"new", icon:"🏂",
+    cat:"snowboards", sub:"salomon", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:190,
+    desc:"Salomon's flagship true-twin freestyle board. Quad Camber and a milled Popster Booster core deliver pop for jumps, transitions and rails without punishing a missed landing.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"153cm",qty:0,hlId:101984},{label:"156cm",qty:0,hlId:101986},{label:"156W",qty:0,hlId:101985},{label:"159W",qty:0,hlId:101987},{label:"162cm",qty:0,hlId:101988}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1190592.jpg?v=1767736839","https://www.evo.com/cdn/shop/files/product-image-1190409.jpg?v=1767736836","https://www.evo.com/cdn/shop/files/product-image-1190407.jpg?v=1767736838","https://www.evo.com/cdn/shop/files/product-image-1190408.jpg?v=1767736837"],
+    longDesc:"The Huck Knife is Salomon's flagship freestyle board, built for riders who spend their day hunting jumps, transitions and rails. A true twin shape rides identically in either direction, so switch feels exactly like regular. The Quad Camber profile blends camber underfoot with rocker at the tip and tail \u2014 you keep the pop and edge hold of camber, but gain forgiveness on imperfect landings and better float when the park gets soft. The Popster Booster core is milled thinner underfoot for easier pressing and reinforced with carbon stringers through the tip and tail, loading up energy for ollies and releasing it hard off the lip. An EQ Rad sidecut keeps turns predictable at speed, and the sintered base holds wax and stays fast lap after lap. Medium flex \u2014 stiff enough to hold a landing, soft enough to butter. Built with 30% bio-based resin.",
+    specs:{"Brand":"Salomon","Model":"Huck Knife","Profile":"Quad Camber (camber underfoot, rocker tip & tail)","Shape":"True Twin","Flex":"Medium","Core":"Popster Booster (milled underfoot + carbon stringers)","Sidecut":"EQ Rad","Base":"Sintered","Terrain":"Park / Freestyle","Skill Level":"Intermediate\u2013Advanced","Gender":"Unisex"},
+    breakdown:[{label:"Snowboard",amount:579.99},{label:"Total",amount:579.99}]
+  },
+  {
+    name:"Salomon Pulse", brand:"Salomon", price:399.99, customMsrp:399.99, customPrice:399.99, badge:"Beginner", badgeType:"new", icon:"🏂",
+    cat:"snowboards", sub:"salomon", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:188,
+    desc:"Forgiving all-mountain board for riders finding their feet. Flat Out Camber and Bite Free Edges make linking turns easy and catching an edge hard.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"145cm",qty:0,hlId:102118},{label:"149cm",qty:0,hlId:101991},{label:"152cm",qty:0,hlId:101992},{label:"156cm",qty:0,hlId:101993},{label:"158W",qty:0,hlId:101994},{label:"160cm",qty:0,hlId:101989},{label:"162W",qty:0,hlId:101990}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1108406.jpg?v=1767733334","https://www.evo.com/cdn/shop/files/product-image-1108408.jpg?v=1767733332","https://www.evo.com/cdn/shop/files/product-image-1108407.jpg?v=1767733335","https://www.evo.com/cdn/shop/files/product-image-1108409.jpg?v=1767733334"],
+    longDesc:"The Pulse is the board that gets people hooked. Its soft flex and Flat Out Camber profile \u2014 flat between the feet with rocker at the tip and tail \u2014 make it genuinely hard to catch an edge, which is exactly what a new rider needs while the muscle memory is still forming. Bite Free Edges are detuned at the contact points so the board slides and pivots instead of grabbing, in soft snow and on firm groomer mornings alike. The Directional Twin shape rides comfortably switch while still favoring a forward stance, so it keeps up as skills progress rather than needing to be replaced after one season. Light, forgiving and genuinely fun from the first chairlift \u2014 one of the easiest boards in the Salomon line to learn on.",
+    specs:{"Brand":"Salomon","Model":"Pulse","Profile":"Flat Out Camber (flat underfoot, rocker tip & tail)","Shape":"Directional Twin","Flex":"Soft","Edges":"Bite Free","Terrain":"All-Mountain","Skill Level":"Beginner\u2013Intermediate","Gender":"Unisex"},
+    breakdown:[{label:"Snowboard",amount:399.99},{label:"Total",amount:399.99}]
   },
   // ── KÄSTLE ADULTS ─────────────────────────────────────
   {
@@ -2101,6 +2123,17 @@ const BINDINGS = [
 
   // ── NEW SNOWBOARDS ────────────────────────────────────────
   {
+    name:"Rossignol Sawblade", brand:"Rossignol", price:499.99, customMsrp:499.99, customPrice:499.99, badge:"Park", badgeType:"new", icon:"🏂",
+    cat:"snowboards", sub:"rossignol", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:187,
+    desc:"Playful freestyle twin for park laps and side hits. A soft 4/10 flex and catch-free AmpTek rocker make learning rails and riding switch far less punishing.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"150cm",qty:0,hlId:102407},{label:"155cm",qty:0,hlId:102408},{label:"155W",qty:0,hlId:102417},{label:"158cm",qty:0,hlId:102409},{label:"160W",qty:0,hlId:102418},{label:"165W",qty:0,hlId:102410}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1227249.jpg?v=1767738213","https://www.evo.com/cdn/shop/files/product-image-1227251.jpg?v=1767738211","https://www.evo.com/cdn/shop/files/product-image-1227250.jpg?v=1767738212","https://www.evo.com/cdn/shop/files/product-image-1227248.jpg?v=1767738211"],
+    longDesc:"The Sawblade is Rossignol's park twin for riders who want to learn tricks without the board fighting back. A true twin shape rides the same in either direction, so switch stops being a separate skill. The AmpTek profile runs 70% rocker to 30% camber \u2014 rocker through the tip and tail keeps the contact points off the snow so edges don't grab on a rail or a sloppy landing, while the camber underfoot preserves enough pop to ollie and enough grip to hold a groomer on the way back to the lift. At 4 out of 10 the flex is genuinely soft, which is what makes pressing and buttering possible early on. Serrated 3S edges add bite on firm snow without the hookiness of a full camber board, and the RadCut sidecut gives a tight 6.1m radius at 150cm for quick, easy turn initiation. A sintered base keeps it fast lap after lap. Best in the park and on groomers \u2014 riders charging steep, high-speed terrain will want something stiffer.",
+    specs:{"Brand":"Rossignol","Model":"Sawblade","Profile":"AmpTek Rocker/Camber/Rocker (70% rocker / 30% camber)","Shape":"True Twin","Flex":"4 / 10 \u2014 Soft","Edges":"Serrated 3S","Sidecut":"RadCut \u2014 6.1m @ 150cm","Base":"Sintered","Terrain":"Park / Groomers / All-Mountain","Skill Level":"Beginner\u2013Advanced","Gender":"Unisex","Country":"France"},
+    breakdown:[{label:"Snowboard",amount:499.99},{label:"Total",amount:499.99}]
+  },
+  {
     name:"Rossignol Jibfluence", brand:"Rossignol", price:379.99, badge:"Jr", badgeType:"new", icon:"🏂",
     cat:"snowboards", sub:"rossignol", gender:"unisex", age:"kid", cond:"new", flatmount:true, popular:118,
     desc:"Kids' all-mountain freestyle snowboard from Rossignol. Poplar core, forgiving flex, and a twin shape built for young riders learning to progress in the park and on the mountain. Available in 135cm and 150cm.",
@@ -2111,12 +2144,12 @@ const BINDINGS = [
     specs:{"Brand":"Rossignol","Profile":"Flat-to-Rocker","Core":"Poplar","Shape":"Twin","Terrain":"All-Mountain / Park","Skill Level":"Beginner–Intermediate","Age":"Junior","Country":"France"}
   },
   {
-    name:"Rossignol UltraViolet Snowboard", brand:"Rossignol", price:349.99, badge:"", badgeType:"default", icon:"🏂",
+    name:"Rossignol UltraViolet Snowboard", brand:"Rossignol", price:399.99, badge:"", badgeType:"default", icon:"🏂",
     cat:"snowboards", sub:"rossignol", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:122,
     desc:"All-mountain freestyle snowboard with a poplar core and forgiving directional twin shape. A great step-up board for intermediate riders exploring the whole mountain.",
     action:"Add to Cart", link:null,
-    sizes:[{label:"139cm",qty:0,hlId:100842}],
-    images:["https://www.evo.com/cdn/shop/files/product-image-1145949.jpg?v=1767735024&width=1080"],
+    sizes:[{label:"139cm",qty:0,hlId:102416},{label:"144cm",qty:0,hlId:102411},{label:"149cm",qty:0,hlId:102412},{label:"154cm",qty:0,hlId:102350}],
+    images:["https://alssports.vteximg.com.br/arquivos/ids/3604970-1520-1520/10613049x3101407.jpg?v=638961880944830000"],
     longDesc:"One of the best freestyle boards to learn and progress on, the Rossignol UltraViolet delivers easy, budget-friendly fun for entry-level riders. A soft, forgiving flex and all-mountain twin shape make it easy to control, catch-free, and endlessly entertaining for new riders finding their footing on the mountain. A go-anywhere board that makes every run fun. Wood cores from sustainably harvested forests.",
     specs:{"Brand":"Rossignol","Profile":"Flat-to-Rocker","Core":"Poplar","Shape":"Directional Twin","Terrain":"All-Mountain","Skill Level":"Intermediate","Country":"France"}
   },
@@ -2127,8 +2160,9 @@ const BINDINGS = [
     longDesc:"The Salomon Assassin is a directional all-mountain freeride board built for riders who want to charge with confidence across the whole mountain. Strong edge hold and a stable platform make it equally at home ripping groomers or floating through fresh snow, giving aggressive riders the power and precision they need to push their limits.",
     action:"Add to Cart", link:null,
     sizes:[
-      {label:"159",  qty:0, hlId:101980},
+      {label:"156",  qty:0, hlId:101981},
       {label:"158W", qty:0, hlId:101982},
+      {label:"159",  qty:0, hlId:101980},
       {label:"163W", qty:0, hlId:101983},
     ],
     images:[
