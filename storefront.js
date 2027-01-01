@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "291 (13 snowboard products added: Mountain Twin, EXP Jr, 11 boots)";
+window.TS_BUILD = "292 (colorway pickers, Alley/EXP photos, Mercury, Myth dedupe)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -1087,15 +1087,6 @@ const BINDINGS = [
     specs:{"Brand":"Rossignol","Flex":"Medium","Color":"Black"}
   },
   {
-    name:"Rossignol Myth Binding", brand:"Rossignol", price:179.99, badge:"", badgeType:"default", icon:"🔩",
-    cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:160,
-    desc:"Rossignol Myth all-mountain snowboard binding. Soft-medium flex, beginner-friendly.",
-    action:"Add to Cart", link:null,
-    sizes:[{label:"S/M",qty:0,hlId:100138}],
-    images:["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsNn_RTeBU6Fq2IduH14g-UDZ139V4NTZbNAemY404RZfOs75rtrOXpco&s=10","https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw806b621e/images/large/RGMC104_MYTH_RGB72DPI_03.jpg?sw=1200&sh=1200"],
-    specs:{"Brand":"Rossignol","Flex":"Soft-Medium","Color":"Black"}
-  },
-  {
     name:"Rossignol Rookie Binding", brand:"Rossignol", price:119.99, customMsrp:119.99, customPrice:119.99, badge:"Entry", badgeType:"new", icon:"🏂",
     cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:75,
     desc:"Rossignol's entry-level binding. Soft flex, simple strap entry, and a lightweight chassis — perfect for beginners just getting started.",
@@ -1170,7 +1161,7 @@ const BINDINGS = [
 
   // ── NIDECKER SNOWBOARD BINDINGS (additional) ─────────────
   {
-    name:"Jones Mercury Binding 2026", brand:"Jones", price:359.99, badge:"", badgeType:"default", icon:"🏂",
+    name:"Jones Mercury Binding", brand:"Jones", price:359.99, noDiscount:true, badge:"", badgeType:"default", icon:"🏂",
     cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:80,
     desc:"Nidecker Mercury all-mountain binding. Stiff and responsive with a streamlined chassis — built for riders who want direct power transfer and precise edge control.",
     action:"Add to Cart", link:null,
@@ -1657,6 +1648,7 @@ const BINDINGS = [
     cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:159,
     desc:"Rome Katana FASE — high-performance step-on freestyle binding using Rome's FASE technology for instant power transfer and locked-in response.",
     action:"Add to Cart", link:null,
+    colorways:[{label:"Black", image:"https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Hero.jpg?v=1757347188"},{label:"White", image:"https://romesnowboards.com/cdn/shop/files/2627_ROME_WEB_BN_KATANA-AW-FASE_C2-WHITE_1_bc19150c-162f-40a2-9cdd-a9be80db316f.jpg?v=1790603373"}],
     sizes:[{label:"S",qty:0,hlId:101779},{label:"S (Women's)",qty:0,hlId:102345},{label:"M/L — Black",qty:0,hlId:102339},{label:"M/L — White",qty:0,hlId:102338},{label:"M/L — Black (2026)",qty:0,hlId:101391},{label:"M/L (Women's)",qty:0,hlId:102346},{label:"L/XL — Black",qty:0,hlId:102341},{label:"L/XL — White",qty:0,hlId:102340}],
     images:["https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Hero.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Front.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Back.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Side.jpg?v=1757347188"],
     longDesc:"",
@@ -2031,7 +2023,7 @@ const BINDINGS = [
     desc:"Easy-turning true twin for kids learning to ride. Soft, forgiving and built to take a beating.",
     action:"Add to Cart", link:null,
     sizes:[{label:"80cm",qty:0,hlId:101449},{label:"90cm",qty:0,hlId:101450},{label:"100cm",qty:0,hlId:101512},{label:"110cm",qty:0,hlId:101513}],
-    images:["https://cdn.shopify.com/s/files/1/2134/9443/products/rossignol-rossignol-planche-a-neige-exp-junior.png"],
+    images:["https://cdn.shopify.com/s/files/1/0286/7439/2148/files/I335198373-1780689939715P88ZNBPNS7YT8N6321GU_954918fe-3031-491a-aa9e-29d567377043.jpg","https://cdn.shopify.com/s/files/1/0286/7439/2148/files/I335198373-17806899495039J8JQGYL8XBW3EFXNSVU.jpg"],
     longDesc:"The EXP Junior is Rossignol's learn-to-ride board for young snowboarders. A true twin shape with Auto-Turn rocker makes it easy to steer and hard to catch an edge on, so kids link turns sooner and stay confident. The soft flex suits lighter riders, and the construction is built to be durable season after season.",
     specs:{"Brand": "Rossignol", "Model": "EXP Junior", "Profile": "AmpTek Auto-Turn Rocker", "Shape": "True Twin", "Flex": "Soft", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Gender": "Kids", "Color": "Blue"},
     breakdown:[{label:"Snowboard",amount:249.99},{label:"Total",amount:249.99}]
@@ -2443,6 +2435,7 @@ const BINDINGS = [
     cat:"snowboard-boots", sub:"rome", gender:"men", age:"adult", cond:"new", popular:150,
     desc:"Medium-flex all-mountain freestyle boot with dual-zone Focus BOA and a heat-moldable Pro F.I.T. liner. Tan or Black.",
     action:"Add to Cart", link:null,
+    colorways:[{label:"Tan", image:"https://www.evo.com/cdn/shop/files/product-image-1021045.jpg?v=1767730089"},{label:"Black", image:"https://www.evo.com/cdn/shop/files/product-image-1021044.jpg?v=1767730086"}],
     sizes:[{label:"7 — Tan",qty:0,hlId:101875},{label:"7 — Black",qty:0,hlId:101876},{label:"7.5 — Tan",qty:0,hlId:101883},{label:"7.5 — Tan (B)",qty:0,hlId:102513},{label:"7.5 — Black",qty:0,hlId:101884},{label:"8.5 — Tan",qty:0,hlId:101877},{label:"8.5 — Black",qty:0,hlId:101878},{label:"9 — Tan",qty:0,hlId:101879},{label:"9 — Black",qty:0,hlId:101880},{label:"12.5 — Tan",qty:0,hlId:101881},{label:"12.5 — Black",qty:0,hlId:101882}],
     images:["https://www.evo.com/cdn/shop/files/product-image-1021045.jpg?v=1767730089", "https://www.evo.com/cdn/shop/files/product-image-1021041.jpg?v=1767730084", "https://www.evo.com/cdn/shop/files/product-image-1021043.jpg?v=1767730087", "https://www.evo.com/cdn/shop/files/product-image-1021044.jpg?v=1767730086", "https://www.evo.com/cdn/shop/files/product-image-1021037.jpg?v=1767730084", "https://www.evo.com/cdn/shop/files/product-image-1021042.jpg?v=1767730086"],
     longDesc:"The Bodega Boa is Rome's smooth-flexing all-mountain boot, equally at home on technical lines and in the park. Focus BOA gives two independent zones that overlap at the ankle, so the upper and lower boot tighten separately. The Pro F.I.T. liner is fully heat-moldable with SkateCuff 3D ankle support and Pro footbeds for comfort out of the box, and the Gripflex outsole keeps traction on the hike. 2023/24 model.",
@@ -2498,6 +2491,7 @@ const BINDINGS = [
     cat:"snowboard-boots", sub:"salomon", gender:"women", age:"adult", cond:"new", popular:172,
     desc:"Soft, comfortable women's boot with a single BOA dial and heat-moldable liner for riders building confidence.",
     action:"Add to Cart", link:null,
+    colorways:[{label:"Tawny Port", image:"https://www.evo.com/cdn/shop/files/product-image-1207076.jpg?v=1767737414"},{label:"Vanilla Ice", image:"https://www.evo.com/cdn/shop/files/product-image-1138362.jpg?v=1767734688"}],
     sizes:[{label:"4 — Tawny Port",qty:0,hlId:101840},{label:"5 — Tawny Port",qty:0,hlId:101830},{label:"6 — Tawny Port",qty:0,hlId:101831},{label:"6.5 — Tawny Port",qty:0,hlId:101832},{label:"7 — Tawny Port",qty:0,hlId:101833},{label:"7.5 — Tawny Port",qty:0,hlId:101834},{label:"8 — Tawny Port",qty:0,hlId:101835},{label:"8.5 — Tawny Port",qty:0,hlId:101836},{label:"9 — Tawny Port",qty:0,hlId:101837},{label:"9.5 — Tawny Port",qty:0,hlId:101838},{label:"10 — Tawny Port",qty:0,hlId:101839},{label:"6 — Vanilla Ice",qty:0,hlId:100694},{label:"9.5 — Vanilla Ice",qty:0,hlId:100701}],
     images:["https://www.evo.com/cdn/shop/files/product-image-1207076.jpg?v=1767737414", "https://www.evo.com/cdn/shop/files/product-image-1207080.jpg?v=1767737415", "https://www.evo.com/cdn/shop/files/product-image-1207091.jpg?v=1767737412", "https://www.evo.com/cdn/shop/files/product-image-1138362.jpg?v=1767734688", "https://www.evo.com/cdn/shop/files/product-image-1138367.jpg?v=1767734687"],
     longDesc:"The Pearl BOA is an approachable all-mountain boot built around comfort. A soft, forgiving flex and women's-specific shape make first turns and first side hits easier, the BOA dial takes up slack quickly for a fast, even fit, and the heat-moldable liner shapes to your foot. The low-profile, lightweight outsole adds board feel without giving up cushioning. Available in Tawny Port and Vanilla Ice.",
@@ -2554,7 +2548,7 @@ const BINDINGS = [
     desc:"Women's all-mountain boot with a BOA H4 dial, articulated cuff and 3-piece tongue for an easy, comfortable fit.",
     action:"Add to Cart", link:null,
     sizes:[{label:"5.5",qty:0,hlId:102422},{label:"7",qty:0,hlId:100843},{label:"7.5",qty:0,hlId:102423},{label:"9",qty:0,hlId:101843},{label:"10",qty:0,hlId:101844}],
-    images:["https://www.evo.com/cdn/shop/files/product-image-1245196.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245198.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245197.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245200.jpg?v=1767738960"],
+    images:["https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dwe75c4711/images/large/RFL0014_ALLEY_BOA_H4_rgb72dpi_01.jpg?sw=1200&sh=1200","https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw6756f512/images/large/RFL0014_ALLEY_BOA_H4_rgb72dpi_02.jpg?sw=1200&sh=1200","https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw9e00e917/images/large/RFL0014_ALLEY_BOA_H4_rgb72dpi_03.jpg?sw=1200&sh=1200","https://www.rossignol.com/dw/image/v2/BJJZ_PRD/on/demandware.static/-/Sites-rossignol-catalog/default/dw3ff3ccc6/images/large/RFL0014_ALLEY_BOA_H4_rgb72dpi_05.jpg?sw=1200&sh=1200"],
     longDesc:"The Alley BOA H4 is Rossignol's comfortable, confidence-building women's boot. A BOA H4 dial gives a quick, precise fit, the articulated cuff moves independently of the lower shell for a smooth flex, and the laminated 3-piece tongue improves fit from instep to shin.",
     specs:{"Brand": "Rossignol", "Model": "Alley BOA H4 Women's", "Lacing": "BOA H4 Coiler", "Flex": "Medium-Soft", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
     breakdown:[{label:"Boots",amount:249.99},{label:"Total",amount:249.99}]
@@ -3721,7 +3715,7 @@ function tsPOpen(idx) {
 
   const sizePickerHTML = hasSizes ? `
     <div class="ts-pm-size-wrap">
-      <span class="ts-pm-size-label">${p.colorways ? 'Confirm Color' : 'Select Size'}</span>
+      <span class="ts-pm-size-label">${(p.colorways && p.sizes.every(s => p.colorways.some(c => c.label === s.label))) ? 'Confirm Color' : 'Select Size'}</span>
       ${tsSizeSelectHTML(p, idx, modalSizeId)}
       <div id="pm-stock-note-${idx}" style="margin-top:5px;font-size:0.78em;"></div>
     </div>` : "";
@@ -5317,7 +5311,16 @@ function tsPColorway(prodIdx, colorIdx) {
       if (sel.options[i].value === c.label) {
         sel.selectedIndex = i;
         sel.dispatchEvent(new Event('change'));
-        break;
+        return;
+      }
+    }
+    // Sized products: jump to the first available size in this color
+    for (let i = 0; i < sel.options.length; i++) {
+      const v = sel.options[i].value;
+      if (!sel.options[i].disabled && (v.indexOf(c.label + ' — ') === 0 || v.slice(-(c.label.length + 3)) === ' — ' + c.label)) {
+        sel.selectedIndex = i;
+        sel.dispatchEvent(new Event('change'));
+        return;
       }
     }
   }
