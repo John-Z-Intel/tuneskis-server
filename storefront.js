@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "289 (Salomon Pulse official colorway images)";
+window.TS_BUILD = "290 (Evo 70 + Katana FASE rewired; Faction BOA 2027, District 2027 added)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -885,7 +885,7 @@ const BINDINGS = [
     cat:"ski-boots", sub:"alpineboots", gender:"unisex", age:"adult", cond:"new", popular:161,
     desc:"Unisex entry-level comfort boot. Super wide 104mm fit, 3-buckle design, and easygoing 70 flex make this the perfect beginner boot.",
     action:"Add to Cart", link:null,
-    sizes:[{label:"25.5",qty:0,hlId:100159},{label:"26.5",qty:0,hlId:100160},{label:"27.5",qty:0,hlId:100161},{label:"28.5",qty:0,hlId:100162},{label:"29.5",qty:0,hlId:100163},{label:"30.5",qty:0,hlId:100164},{label:"31.5",qty:0,hlId:100165}],
+    sizes:[{label:"24.5",qty:0,hlId:102499},{label:"25.5",qty:0,hlId:102500},{label:"26.5",qty:0,hlId:102501},{label:"27.5",qty:0,hlId:102502},{label:"28.5",qty:0,hlId:101909},{label:"29.5",qty:0,hlId:101910},{label:"30.5",qty:0,hlId:102503},{label:"31.5",qty:0,hlId:100165},{label:"33.5",qty:0,hlId:102504}],
     images:["https://www.evo.com/cdn/shop/files/product-image-1283410.jpg?v=1774627835","https://www.evo.com/cdn/shop/files/product-image-1283405.jpg?v=1774627837","https://www.evo.com/cdn/shop/files/product-image-1283400.jpg?v=1774627837","https://www.evo.com/cdn/shop/files/product-image-1283403.jpg?v=1774627839"],
     longDesc:"Supreme comfort is the name of the game with the Rossignol Evo 70. A new entry-level boot built to let you forget you're wearing ski boots and get on with the joy of skiing, it pairs a super wide 104mm fit with a 3-buckle design and an easygoing 70 flex — the perfect beginner boot. The overlap shell structure is wide open at the rear for easy foot entry, while an articulated highback recreates the feel of a traditional four-buckle boot. The Comfort Fit liner uses soft, plush materials with a welded sole for added thermal insulation, and a 35mm velcro power strap adds a final layer of secure, adjustable support.",
     specs:{"Brand":"Rossignol","Model":"Evo 70","Last Width":"104mm (Comfort Fit)","Flex Index":"70","Shell":"Polyolefine, Overlap Structure","Buckles":"3 Micro Alloy","Liner":"Comfort Fit, Welded Sole","Power Strap":"35mm Velcro","Sole":"Replaceable ISO 5355 Alpine","Ability Level":"Beginner–Intermediate","Gender":"Unisex","Warranty":"2 Years"},
@@ -1229,6 +1229,17 @@ const BINDINGS = [
     images:["https://www.christysports.com/dw/image/v2/BGBB_PRD/on/demandware.static/-/Sites-master-winter/default/dw314a2fbd/8106430_320_2.jpg?sw=1600&sh=1600","https://www.christysports.com/dw/image/v2/BGBB_PRD/on/demandware.static/-/Sites-master-winter/default/dwcf106b04/8106430_320_1.jpg?sw=1600&sh=1600"],
     longDesc:"The Salomon Nesta is a mid-range all-mountain binding built for intermediate riders who want a smooth, versatile ride across the whole resort. A medium flex and Salomon\'s comfortable QuickWire strap system deliver confident, responsive performance on groomed runs and beyond, while a lightweight chassis keeps fatigue at bay on long days. A reliable, well-rounded binding for riders ready to explore more of the mountain.",
     specs:{"Brand":"Salomon","Flex":"Medium","Terrain":"All-Mountain","Skill Level":"Beginner–Intermediate"}
+  },
+  {
+    name:"Salomon District Binding 2027", hlName:"District Binding", brand:"Salomon", price:299.99, noDiscount:true, badge:"New", badgeType:"new", icon:"🏂",
+    cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:160,
+    desc:"This season's District. Shadow Fit heelcup, asymmetrical highback and a forgiving flex for park laps and groomers.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"S",qty:0,hlId:102135},{label:"L",qty:0,hlId:102136}],
+    images:["https://cdn.dam.salomon.com/a7c4e36d-3613-49f3-b96e-b360010829a9/L49289800/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/924f83ed-c5e1-4819-811e-b40300dc9237/L49289800/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/c449ca7f-6bff-4450-a08c-b40300dc937e/L49289800/PNG-2000px-max-72dpi.png"],
+    longDesc:"The District is the playful end of Salomon's binding line, built for riders who know their home mountain and split their days between the park, side hits and groomers. The Shadow Fit baseplate uses a flexible heelcup and Kevlar Quickwire for a natural boot-to-binding connection that still drives the edge when you need it. The asymmetrical District highback has a 12° pre-rotated shape for support without restricting movement, and a tool-free toe ramp dials in toe-edge response. Salomon's Integrated Mounting System keeps the disc screws in place when you adjust stance or swap boards.",
+    specs:{"Brand":"Salomon","Model":"District (2026/27)","Flex":"Soft–Medium","Baseplate":"Shadow Fit, 30% fiberglass nylon","Highback":"District, asymmetrical, 12° pre-rotated","Mounting":"IMS universal disc (4-hole / Channel)","Terrain":"All-Mountain / Park","Skill Level":"Intermediate–Advanced","Color":"Black"},
+    breakdown:[{label:"Binding",amount:299.99},{label:"Total",amount:299.99}]
   },
   {
     name:"Salomon District Binding", brand:"Salomon", price:289.99, customMsrp:289.99, customPrice:289.99, badge:"", badgeType:"default", icon:"🏂",
@@ -1646,11 +1657,11 @@ const BINDINGS = [
     cat:"bindings", sub:"snowboard-binding", gender:"unisex", age:"adult", cond:"new", popular:159,
     desc:"Rome Katana FASE — high-performance step-on freestyle binding using Rome's FASE technology for instant power transfer and locked-in response.",
     action:"Add to Cart", link:null,
-    sizes:[{label:"S",qty:0,hlId:101779},{label:"M/L",qty:0,hlId:101391},{label:"L/XL",qty:0,hlId:101392}],
+    sizes:[{label:"S",qty:0,hlId:101779},{label:"S (Women's)",qty:0,hlId:102345},{label:"M/L — Black",qty:0,hlId:102339},{label:"M/L — White",qty:0,hlId:102338},{label:"M/L — Black (2026)",qty:0,hlId:101391},{label:"M/L (Women's)",qty:0,hlId:102346},{label:"L/XL — Black",qty:0,hlId:102341},{label:"L/XL — White",qty:0,hlId:102340}],
     images:["https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Hero.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Front.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Back.jpg?v=1757347188","https://romesnowboards.com/cdn/shop/files/2526_Rome-Web_BN_Katana-AW-FASE_C1-Side.jpg?v=1757347188"],
     longDesc:"",
-    specs:{"Brand":"Nitro","Technology":"FASE (Forward Angled Strap Entry)","Frame":"ProFlex Nylon","Highback":"Asymmetric Freecarve","Baseplate":"3D Canted Aluminum","Straps":"ProFit Ankle + FASE Toe","Flex":"Stiff (8/10)","Terrain":"Freeride / All-Mountain Expert"},
-    breakdown:[{label:"Binding",amount:409.99},{label:"Total",amount:409.99}]
+    specs:{"Brand":"Rome","Technology":"FASE (Forward Angled Strap Entry)","Frame":"ProFlex Nylon","Highback":"Asymmetric Freecarve","Baseplate":"3D Canted Aluminum","Straps":"ProFit Ankle + FASE Toe","Flex":"Stiff (8/10)","Terrain":"Freeride / All-Mountain Expert"},
+    breakdown:[{label:"Binding",amount:429.99},{label:"Total",amount:429.99}]
   },
   {
     name:"Carbon Supermatic Binding", brand:"Nidecker", price:524.99, customMsrp:524.99, customPrice:524.99, badge:"Carbon", badgeType:"pop", icon:"🏂",
@@ -2366,6 +2377,17 @@ const BINDINGS = [
       "https://www.nidecker.com/cdn/shop/files/N.26.BTW.ATW.C1-Altai_W_Purple-3.webp?v=1786448609&width=1946"
     ],
     specs:{"Brand":"Nidecker","Model":"Altai W","Color":"Purple","Terrain":"All-Mountain","Gender":"Women's","Skill Level":"Intermediate–Advanced","Country":"Switzerland"}
+  },
+  {
+    name:"Salomon Faction BOA 2027", hlName:"Faction BOA", brand:"Salomon", price:279.99, noDiscount:true, badge:"New", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"salomon", gender:"men", age:"adult", cond:"new", popular:176,
+    desc:"This season's Faction BOA. Soft, forgiving flex, a single BOA dial and a heat-moldable liner — the boot for stepping out of rentals and progressing fast.",
+    longDesc:"The 2027 Faction BOA is Salomon's boot for riders who are building something: a style, a bag of tricks, a reason to be first on the lift. It borrows from Salomon's footwear side — the Feather 1.0 outsole is light, soaks up landings and grips a slick lift ramp — and pairs it with a soft, forgiving flex that makes learning easier without feeling sloppy on groomers. A single BOA dial gets you laced and back on the chair in seconds, and the heat-moldable liner shapes to your foot for all-day comfort. Regular width, fits true to size.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"9",qty:0,hlId:102119},{label:"9.5",qty:0,hlId:102120},{label:"10",qty:0,hlId:102121},{label:"10.5",qty:0,hlId:102122},{label:"11",qty:0,hlId:102123},{label:"11.5",qty:0,hlId:102124},{label:"12",qty:0,hlId:102125}],
+    images:["https://cdn.dam.salomon.com/eda3d183-166b-40cf-9bbc-b36001090e5c/L49140500/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/3b042099-56f9-4d14-b4bc-b3e200a11b2d/L49140500/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/9fab59c7-be69-43e0-bfb7-b3e200a1e963/L49140500/PNG-2000px-max-72dpi.png","https://cdn.dam.salomon.com/c24fd415-8dfb-4f67-8576-b3e200a11d55/L49140500/PNG-2000px-max-72dpi.png"],
+    specs:{"Brand":"Salomon","Model":"Faction BOA (2026/27)","Lacing":"BOA Fit System, single dial","Flex":"Soft","Liner":"Heat Moldable","Outsole":"Feather 1.0","Width":"Regular","Terrain":"All-Mountain","Skill Level":"Beginner–Intermediate","Color":"Black"},
+    breakdown:[{label:"Boots",amount:279.99},{label:"Total",amount:279.99}]
   },
   {
     name:"Salomon Faction BOA", brand:"Salomon", price:279.99, customMsrp:279.99, customPrice:279.99, badge:"", badgeType:"default", icon:"👟",
