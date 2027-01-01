@@ -2,7 +2,7 @@
 // ── Build stamp — check what's actually deployed ──────────────
 // In the browser console on /store you'll see this line. If the number
 // doesn't match the ?v= in the Squarespace footer, you're on a stale file.
-window.TS_BUILD = "290 (Evo 70 + Katana FASE rewired; Faction BOA 2027, District 2027 added)";
+window.TS_BUILD = "291 (13 snowboard products added: Mountain Twin, EXP Jr, 11 boots)";
 console.log("%c[TuneSkis] storefront build " + window.TS_BUILD, "background:#4db8ff;color:#000;padding:2px 6px;border-radius:3px;font-weight:bold");
 // Prints what the deal engine actually sees. Run tsDealDebug() in the console
 // any time to find out why a deal is or isn't showing.
@@ -2015,6 +2015,28 @@ const BINDINGS = [
     breakdown:[{label:"Snowboard",amount:699.99},{label:"Total",amount:699.99}]
   },
   {
+    name:"Jones Mountain Twin", hlName:"Mountain Twin Snb", brand:"Jones", price:599.99, noDiscount:true, badge:"New", badgeType:"new", icon:"🏂",
+    cat:"snowboards", sub:"jones", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:177,
+    desc:"Jones's do-everything directional twin. CamRock profile, medium flex and a sintered base for the whole mountain.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"151",qty:0,hlId:102489},{label:"153W",qty:0,hlId:102490},{label:"154",qty:0,hlId:102485},{label:"156W",qty:0,hlId:102491},{label:"157",qty:0,hlId:102486},{label:"159W",qty:0,hlId:102487},{label:"160",qty:0,hlId:102488},{label:"164UW",qty:0,hlId:102507}],
+    images:["https://www.jonessnowboards.com/cdn/shop/files/J.27.SNM.MTN-gallery-1_971313d3-abd1-4615-9b46-e1e7d8b23a47.webp?v=1792466494", "https://www.jonessnowboards.com/cdn/shop/files/J.27.SNM.MTN-gallery-3_c78e13f2-2478-453c-bcf3-bc6fa73cd53e.webp?v=1792466494", "https://www.jonessnowboards.com/cdn/shop/files/J.27.SNM.MTN-gallery-4_3bd95131-5164-4c4d-ba17-7a747b235e60.webp?v=1792466494", "https://www.jonessnowboards.com/cdn/shop/files/J.27.SNM.MTN-gallery-5.webp?v=1782443891"],
+    longDesc:"The Mountain Twin is the board Jones builds for riders who want one deck for everything. A directional twin shape with a slightly longer nose rides switch naturally but still floats when it snows. The CamRock profile puts camber between the bindings for pop and edge hold, with matching rocker in the nose and tail to keep it loose and catch-free. A medium 6/10 flex, Traction Tech edges and a Medium 3D Contour Base make it as comfortable carving groomers as it is in the park or the trees. Dual-density paulownia and poplar Master Core, ampliTex carbon/flax stringers and a fast Sintered 8000 base.",
+    specs:{"Brand": "Jones", "Model": "Mountain Twin (2026/27)", "Profile": "CamRock (camber between bindings, rocker tip & tail)", "Shape": "Directional Twin", "Flex": "Medium (6 / 10)", "Core": "Master Core — Paulownia / Poplar", "Stringers": "ampliTex Carbon/Flax", "Base": "Sintered 8000, Medium 3D Contour", "Terrain": "All-Mountain / Freestyle / Powder", "Skill Level": "Beginner–Expert", "Gender": "Unisex"},
+    breakdown:[{label:"Snowboard",amount:599.99},{label:"Total",amount:599.99}]
+  },
+  {
+    name:"Rossignol EXP Junior", hlName:"EXP Junior", brand:"Rossignol", price:249.99, noDiscount:true, badge:"Jr", badgeType:"new", icon:"🏂",
+    cat:"snowboards", sub:"rossignol", gender:"unisex", age:"kid", cond:"new", flatmount:true, popular:114,
+    desc:"Easy-turning true twin for kids learning to ride. Soft, forgiving and built to take a beating.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"80cm",qty:0,hlId:101449},{label:"90cm",qty:0,hlId:101450},{label:"100cm",qty:0,hlId:101512},{label:"110cm",qty:0,hlId:101513}],
+    images:["https://cdn.shopify.com/s/files/1/2134/9443/products/rossignol-rossignol-planche-a-neige-exp-junior.png"],
+    longDesc:"The EXP Junior is Rossignol's learn-to-ride board for young snowboarders. A true twin shape with Auto-Turn rocker makes it easy to steer and hard to catch an edge on, so kids link turns sooner and stay confident. The soft flex suits lighter riders, and the construction is built to be durable season after season.",
+    specs:{"Brand": "Rossignol", "Model": "EXP Junior", "Profile": "AmpTek Auto-Turn Rocker", "Shape": "True Twin", "Flex": "Soft", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Gender": "Kids", "Color": "Blue"},
+    breakdown:[{label:"Snowboard",amount:249.99},{label:"Total",amount:249.99}]
+  },
+  {
     name:"Jones Tweaker Pro", brand:"Jones", price:503.99, customMsrp:629.99, customPrice:503.99, msrp:629.99, badge:"Freestyle", badgeType:"new", icon:"🏂",
     cat:"snowboards", sub:"jones", gender:"unisex", age:"adult", cond:"new", flatmount:true, popular:168,
     desc:"Jones' dedicated freestyle twin. Flat-to-rocker profile, a twin shape, and light poplar/paulownia core for maximum creativity in the park and beyond.",
@@ -2415,6 +2437,127 @@ const BINDINGS = [
       "https://images.evo.com/imgp/700/239780/1013305/salomon-faction-boa-snowboard-boots-.jpg"
     ],
     specs:{"Brand":"Salomon","Lacing":"BOA Single-Zone","Flex":"Medium","Liner":"Custom Fit Molding","Terrain":"All-Mountain","Skill Level":"Beginner–Intermediate","Color":"Black / Steeple Gray"}
+  },
+  {
+    name:"Rome Bodega Boa", hlName:"Bodega Boa", brand:"Rome", price:329.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"men", age:"adult", cond:"new", popular:150,
+    desc:"Medium-flex all-mountain freestyle boot with dual-zone Focus BOA and a heat-moldable Pro F.I.T. liner. Tan or Black.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"7 — Tan",qty:0,hlId:101875},{label:"7 — Black",qty:0,hlId:101876},{label:"7.5 — Tan",qty:0,hlId:101883},{label:"7.5 — Tan (B)",qty:0,hlId:102513},{label:"7.5 — Black",qty:0,hlId:101884},{label:"8.5 — Tan",qty:0,hlId:101877},{label:"8.5 — Black",qty:0,hlId:101878},{label:"9 — Tan",qty:0,hlId:101879},{label:"9 — Black",qty:0,hlId:101880},{label:"12.5 — Tan",qty:0,hlId:101881},{label:"12.5 — Black",qty:0,hlId:101882}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1021045.jpg?v=1767730089", "https://www.evo.com/cdn/shop/files/product-image-1021041.jpg?v=1767730084", "https://www.evo.com/cdn/shop/files/product-image-1021043.jpg?v=1767730087", "https://www.evo.com/cdn/shop/files/product-image-1021044.jpg?v=1767730086", "https://www.evo.com/cdn/shop/files/product-image-1021037.jpg?v=1767730084", "https://www.evo.com/cdn/shop/files/product-image-1021042.jpg?v=1767730086"],
+    longDesc:"The Bodega Boa is Rome's smooth-flexing all-mountain boot, equally at home on technical lines and in the park. Focus BOA gives two independent zones that overlap at the ankle, so the upper and lower boot tighten separately. The Pro F.I.T. liner is fully heat-moldable with SkateCuff 3D ankle support and Pro footbeds for comfort out of the box, and the Gripflex outsole keeps traction on the hike. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Bodega Boa (2023/24)", "Lacing": "Focus BOA, dual zone", "Flex": "Medium (6 / 10)", "Liner": "Pro F.I.T., heat moldable", "Outsole": "Gripflex", "Terrain": "All-Mountain / Freestyle", "Skill Level": "Intermediate–Advanced", "Color": "Tan / Black"},
+    breakdown:[{label:"Boots",amount:329.99},{label:"Total",amount:329.99}]
+  },
+  {
+    name:"Rome Stomp Boa W", hlName:"Stomp Boa W", brand:"Rome", price:249.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"women", age:"adult", cond:"new", popular:149,
+    desc:"Comfort-first women's boot with a single BOA dial and a heat-moldable liner. A great first boot that keeps up as you progress.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"6",qty:0,hlId:100484},{label:"6 (B)",qty:0,hlId:101889},{label:"6.5",qty:0,hlId:100485},{label:"7",qty:0,hlId:100486},{label:"7.5",qty:0,hlId:101891},{label:"8",qty:0,hlId:101892},{label:"8.5",qty:0,hlId:100489},{label:"9",qty:0,hlId:100490},{label:"9.5",qty:0,hlId:101893},{label:"10",qty:0,hlId:101894}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1021058.jpg?v=1767730086", "https://www.evo.com/cdn/shop/files/product-image-1021059.jpg?v=1767730085", "https://www.evo.com/cdn/shop/files/product-image-1021054.jpg?v=1767730089", "https://www.evo.com/cdn/shop/files/product-image-1021060.jpg?v=1767730086"],
+    longDesc:"The Stomp Boa is a supple, progression-minded women's boot for riders who want dependable performance at a fair price. A single BOA dial makes getting in and adjusting on the hill quick, the Rad F.I.T. liner is fully heat-moldable for a locked-in fit, and the medium-flex Gripflex outsole is light with solid traction. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Stomp Boa Women's (2023/24)", "Lacing": "Single BOA", "Flex": "Medium", "Liner": "Rad F.I.T., heat moldable", "Outsole": "Gripflex", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:249.99},{label:"Total",amount:249.99}]
+  },
+  {
+    name:"Rossignol Crank BOA H4", hlName:"Crank Boa H4", brand:"Rossignol", price:299.99, noDiscount:true, badge:"New", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rossignol", gender:"men", age:"adult", cond:"new", popular:171,
+    desc:"Progressive all-mountain boot with a BOA H4 dial, articulated cuff and heat-moldable liner.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"5.5",qty:0,hlId:101203},{label:"6.5",qty:0,hlId:101204},{label:"7.5",qty:0,hlId:101205},{label:"8.5",qty:0,hlId:101206},{label:"9.5",qty:0,hlId:101207},{label:"10.5",qty:0,hlId:101208},{label:"11.5",qty:0,hlId:101209},{label:"12.5",qty:0,hlId:101210},{label:"13.5",qty:0,hlId:101211},{label:"14.5",qty:0,hlId:101212},{label:"15.5",qty:0,hlId:101213}],
+    images:["https://alssports.vteximg.com.br/arquivos/ids/3438268/10613054x1134448.jpg?v=638920406395570000", "https://alssports.vteximg.com.br/arquivos/ids/3438563/10613054x1134448_alt1.jpg?v=638920408464030000", "https://alssports.vteximg.com.br/arquivos/ids/3439040/10613054x1134448_alt2.jpg?v=638920411649370000", "https://alssports.vteximg.com.br/arquivos/ids/3439276/10613054x1134448_alt3.jpg?v=638920413233030000"],
+    longDesc:"The Crank BOA H4 gives progressing riders the support to push their riding without a harsh, stiff boot. The BOA H4 Coiler dial tightens quickly and precisely, an articulated cuff lets the upper move independently for a smooth, natural flex, and the thermo-moldable liner shapes to your foot. A durable rubber outsole and EVA midsole handle icy parking lots and long days alike.",
+    specs:{"Brand": "Rossignol", "Model": "Crank BOA H4 (2026/27)", "Lacing": "BOA H4 Coiler", "Flex": "Medium (5 / 10)", "Liner": "Thermo-moldable", "Outsole": "Rubber, EVA midsole", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black / Blue"},
+    breakdown:[{label:"Boots",amount:299.99},{label:"Total",amount:299.99}]
+  },
+  {
+    name:"Bataleon Rave Double BOA", hlName:"Rave Double BOA", brand:"Bataleon", price:379.99, noDiscount:true, badge:"New", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"bataleon", gender:"men", age:"adult", cond:"new", popular:173,
+    desc:"Mid-flex all-mountain boot with two independent BOA zones and Bataleon's Future Flex construction.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"7",qty:0,hlId:101934},{label:"8",qty:0,hlId:101935},{label:"8.5",qty:0,hlId:101936},{label:"9",qty:0,hlId:101937},{label:"9.5",qty:0,hlId:101938},{label:"10",qty:0,hlId:101939},{label:"10.5",qty:0,hlId:101940},{label:"11",qty:0,hlId:101941},{label:"11.5",qty:0,hlId:101942},{label:"12",qty:0,hlId:101943},{label:"13",qty:0,hlId:101944}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1308465.jpg?v=1781551512", "https://www.evo.com/cdn/shop/files/product-image-1308467.jpg?v=1781551512", "https://www.evo.com/cdn/shop/files/product-image-1308468.jpg?v=1781551512"],
+    longDesc:"The Rave Double BOA is Bataleon's versatile mid-flex boot for park laps, groomers and sidecountry alike. Two independent BOA zones dial in the upper and lower boot separately, Future Flex construction keeps the flex consistent over the life of the boot, and the SureGrip outsole holds on icy bootpacks and parking lots. A solid pick for intermediate to advanced riders who want one boot for everything.",
+    specs:{"Brand": "Bataleon", "Model": "Rave Double BOA (2026/27)", "Lacing": "Double BOA", "Flex": "Medium (5 / 10)", "Construction": "Future Flex", "Outsole": "SureGrip", "Terrain": "All-Mountain", "Skill Level": "Intermediate–Advanced", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:379.99},{label:"Total",amount:379.99}]
+  },
+  {
+    name:"Rome Minishred Boa", hlName:"Minishred Boa Boot", brand:"Rome", price:139.99, badge:"Jr", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"unisex", age:"kid", cond:"new", popular:113,
+    desc:"Kids' boot with a single BOA dial, easy-entry linerless build and Grows With You footbeds.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"11C",qty:0,hlId:101531},{label:"12C",qty:0,hlId:101845},{label:"13C",qty:0,hlId:101846},{label:"1K",qty:0,hlId:101530},{label:"2K",qty:0,hlId:101532},{label:"3K",qty:0,hlId:101533}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-837074.jpg?v=1767750682"],
+    longDesc:"The Minishred is the boot Rome wishes every kid started on. A single BOA dial is easy for small, gloved hands, the linerless construction slips on without a fight and flexes softly, and stacked Grows With You footbeds let the boot size up as feet grow. A one-piece rubber outsole gives plenty of traction. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Minishred Boa (2023/24)", "Lacing": "Single BOA", "Flex": "Soft (4 / 10)", "Construction": "Linerless", "Footbed": "Grows With You (size adjustable)", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:139.99},{label:"Total",amount:139.99}]
+  },
+  {
+    name:"Salomon Pearl BOA", hlName:"Pearl Boa W", brand:"Salomon", price:269.99, noDiscount:true, badge:"", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"salomon", gender:"women", age:"adult", cond:"new", popular:172,
+    desc:"Soft, comfortable women's boot with a single BOA dial and heat-moldable liner for riders building confidence.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"4 — Tawny Port",qty:0,hlId:101840},{label:"5 — Tawny Port",qty:0,hlId:101830},{label:"6 — Tawny Port",qty:0,hlId:101831},{label:"6.5 — Tawny Port",qty:0,hlId:101832},{label:"7 — Tawny Port",qty:0,hlId:101833},{label:"7.5 — Tawny Port",qty:0,hlId:101834},{label:"8 — Tawny Port",qty:0,hlId:101835},{label:"8.5 — Tawny Port",qty:0,hlId:101836},{label:"9 — Tawny Port",qty:0,hlId:101837},{label:"9.5 — Tawny Port",qty:0,hlId:101838},{label:"10 — Tawny Port",qty:0,hlId:101839},{label:"6 — Vanilla Ice",qty:0,hlId:100694},{label:"9.5 — Vanilla Ice",qty:0,hlId:100701}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1207076.jpg?v=1767737414", "https://www.evo.com/cdn/shop/files/product-image-1207080.jpg?v=1767737415", "https://www.evo.com/cdn/shop/files/product-image-1207091.jpg?v=1767737412", "https://www.evo.com/cdn/shop/files/product-image-1138362.jpg?v=1767734688", "https://www.evo.com/cdn/shop/files/product-image-1138367.jpg?v=1767734687"],
+    longDesc:"The Pearl BOA is an approachable all-mountain boot built around comfort. A soft, forgiving flex and women's-specific shape make first turns and first side hits easier, the BOA dial takes up slack quickly for a fast, even fit, and the heat-moldable liner shapes to your foot. The low-profile, lightweight outsole adds board feel without giving up cushioning. Available in Tawny Port and Vanilla Ice.",
+    specs:{"Brand": "Salomon", "Model": "Pearl BOA", "Lacing": "BOA H4 Coiler", "Flex": "Soft", "Liner": "Heat moldable", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Tawny Port / Vanilla Ice"},
+    breakdown:[{label:"Boots",amount:269.99},{label:"Total",amount:269.99}]
+  },
+  {
+    name:"Rome Bodega Hybrid Boa", hlName:"Bodega Hybrid Boa", brand:"Rome", price:279.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"men", age:"adult", cond:"new", popular:148,
+    desc:"Traditional laces with a BOA heel-lock. Medium flex, heat-moldable liner, skate-inspired feel.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"7.5",qty:0,hlId:101885},{label:"8",qty:0,hlId:101886},{label:"8 (B)",qty:0,hlId:101895},{label:"8.5",qty:0,hlId:101887},{label:"9",qty:0,hlId:101888},{label:"12",qty:0,hlId:101896}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1021050.jpg?v=1767730085", "https://www.evo.com/cdn/shop/files/product-image-1021049.jpg?v=1767730086", "https://www.evo.com/cdn/shop/files/product-image-1021048.jpg?v=1767730085", "https://www.evo.com/cdn/shop/files/product-image-1021046.jpg?v=1767730085"],
+    longDesc:"The Bodega Hybrid Boa is for riders who prefer laces as the main closure but want the heel hold of BOA. Traditional lacing sets the fit exactly where you like it, while the Hybrid Heel Lock BOA cinches the liner to cut heel lift. The Pro F.I.T. liner is fully heat-moldable and the Gripflex outsole gives a medium, responsive flex with good traction. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Bodega Hybrid Boa (2023/24)", "Lacing": "Traditional lace + Heel Lock BOA", "Flex": "Medium (6 / 10)", "Liner": "Pro F.I.T., heat moldable", "Outsole": "Gripflex", "Terrain": "All-Mountain / Freestyle", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:279.99},{label:"Total",amount:279.99}]
+  },
+  {
+    name:"Rome Libertine Hybrid Boa", hlName:"Libertine Hybrid Boa", brand:"Rome", price:379.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"men", age:"adult", cond:"new", popular:147,
+    desc:"Medium-stiff freeride boot with traditional laces, a BOA heel-lock and an Ultralon heat-moldable liner.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"9.5",qty:0,hlId:101873},{label:"11.5",qty:0,hlId:101874}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1061626.jpg?v=1767731611", "https://www.evo.com/cdn/shop/files/product-image-1061625.jpg?v=1767731612", "https://www.evo.com/cdn/shop/files/product-image-1061629.jpg?v=1767731611", "https://www.evo.com/cdn/shop/files/product-image-1061616.jpg?v=1767731610"],
+    longDesc:"The Libertine Hybrid Boa is Rome's powerful, durable freeride boot. Traditional laces handle the outer closure while a Hybrid Heel Lock BOA secures the liner for heel hold and ankle support. The Ultralon closed-cell foam liner is heat-moldable and resists packing out, and the medium-stiff flex gives the response for fast, committed riding. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Libertine Hybrid Boa (2023/24)", "Lacing": "Traditional lace + Heel Lock BOA", "Flex": "Medium-Stiff (7 / 10)", "Liner": "Ultralon F.I.T., heat moldable", "Terrain": "All-Mountain / Freeride", "Skill Level": "Intermediate–Advanced", "Color": "Black / Brown"},
+    breakdown:[{label:"Boots",amount:379.99},{label:"Total",amount:379.99}]
+  },
+  {
+    name:"Rome Bodega Boa W", hlName:"Bodega Boa W", brand:"Rome", price:329.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rome", gender:"women", age:"adult", cond:"new", popular:146,
+    desc:"Women's medium-flex all-mountain boot with dual-zone Focus BOA and a heat-moldable Pro F.I.T. liner.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"6",qty:0,hlId:101897},{label:"6.5",qty:0,hlId:101898},{label:"7",qty:0,hlId:101899},{label:"7.5",qty:0,hlId:101900},{label:"8.5",qty:0,hlId:101901},{label:"10",qty:0,hlId:101902}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1245139.jpg?v=1767738958", "https://www.evo.com/cdn/shop/files/product-image-1245134.jpg?v=1767738957", "https://www.evo.com/cdn/shop/files/product-image-1245138.jpg?v=1767738956"],
+    longDesc:"The women's Bodega Boa pairs out-of-the-box comfort with the response for riding the whole mountain. Dual-zone Focus BOA tightens the upper and lower boot independently, the Pro F.I.T. liner is fully heat-moldable, and the Gripflex outsole gives a medium, responsive flex with traction underfoot. 2023/24 model.",
+    specs:{"Brand": "Rome", "Model": "Bodega Boa Women's (2023/24)", "Lacing": "Focus BOA, dual zone", "Flex": "Medium", "Liner": "Pro F.I.T., heat moldable", "Outsole": "Gripflex", "Terrain": "All-Mountain / Freestyle", "Skill Level": "Intermediate–Advanced", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:329.99},{label:"Total",amount:329.99}]
+  },
+  {
+    name:"Bataleon Twist Double BOA", hlName:"Twist Double BOA", brand:"Bataleon", price:319.99, noDiscount:true, badge:"New", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"bataleon", gender:"men", age:"adult", cond:"new", popular:170,
+    desc:"Soft, forgiving boot with dual-zone BOA for riders progressing across the whole mountain.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"10",qty:0,hlId:101955},{label:"10.5",qty:0,hlId:101956},{label:"11",qty:0,hlId:101957},{label:"11.5",qty:0,hlId:101958},{label:"12",qty:0,hlId:101959},{label:"13",qty:0,hlId:101960}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1308466.jpg?v=1781551512", "https://www.evo.com/cdn/shop/files/product-image-1308475.jpg?v=1781551512", "https://www.evo.com/cdn/shop/files/product-image-1308470.jpg?v=1781551512"],
+    longDesc:"The Twist Double BOA is Bataleon's comfortable, easy-riding boot for beginner to intermediate riders. Two BOA zones make it simple to set the upper and lower fit separately, the softer flex is forgiving while you build skills, and the SureGrip outsole keeps you upright off the board. Softer and easier to ride than the stiffer boots in Bataleon's line, with the same thoughtful construction.",
+    specs:{"Brand": "Bataleon", "Model": "Twist Double BOA (2026/27)", "Lacing": "Double BOA", "Flex": "Soft", "Outsole": "SureGrip", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:319.99},{label:"Total",amount:319.99}]
+  },
+  {
+    name:"Rossignol Alley BOA H4 W", hlName:"Alley Boa H4", brand:"Rossignol", price:249.99, badge:"Sale", badgeType:"new", icon:"👟",
+    cat:"snowboard-boots", sub:"rossignol", gender:"women", age:"adult", cond:"new", popular:145,
+    desc:"Women's all-mountain boot with a BOA H4 dial, articulated cuff and 3-piece tongue for an easy, comfortable fit.",
+    action:"Add to Cart", link:null,
+    sizes:[{label:"5.5",qty:0,hlId:102422},{label:"7",qty:0,hlId:100843},{label:"7.5",qty:0,hlId:102423},{label:"9",qty:0,hlId:101843},{label:"10",qty:0,hlId:101844}],
+    images:["https://www.evo.com/cdn/shop/files/product-image-1245196.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245198.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245197.jpg?v=1767738960", "https://www.evo.com/cdn/shop/files/product-image-1245200.jpg?v=1767738960"],
+    longDesc:"The Alley BOA H4 is Rossignol's comfortable, confidence-building women's boot. A BOA H4 dial gives a quick, precise fit, the articulated cuff moves independently of the lower shell for a smooth flex, and the laminated 3-piece tongue improves fit from instep to shin.",
+    specs:{"Brand": "Rossignol", "Model": "Alley BOA H4 Women's", "Lacing": "BOA H4 Coiler", "Flex": "Medium-Soft", "Terrain": "All-Mountain", "Skill Level": "Beginner–Intermediate", "Color": "Black"},
+    breakdown:[{label:"Boots",amount:249.99},{label:"Total",amount:249.99}]
   },
   {
     name:"Bataleon Salsa Double BOA", brand:"Bataleon", price:439.99, customMsrp:439.99, customPrice:439.99, badge:"New", badgeType:"new", icon:"👟",
